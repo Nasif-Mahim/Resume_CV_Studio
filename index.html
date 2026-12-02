@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeCV Studio — Classic Resume &amp; CV Home Base</title>
+  <link rel="preload" as="image" href="assets/hero-classic-office.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ResumeCV Studio Home">
+        <span class="brand-mark" aria-hidden="true">RC</span>
+        <span class="brand-text">
+          <span class="brand-name">ResumeCV Studio</span>
+          <span class="brand-sub">Career Documents</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link is-current">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume <span class="badge badge-active">Active</span></a></li>
+          <li><a href="cv.html" class="nav-link">CV <span class="badge badge-active">Active</span></a></li>
+        </ul>
+      </nav>
+      <div id="auth-nav-slot" class="auth-nav-slot"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Formal-Dress Job Seekers Background -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          id="hero-bg-img"
+          class="hero-bg-img"
+          src="assets/hero-classic-office.jpg"
+          alt="A male and a female professional in formal business attire holding their own portfolios while looking forward to career opportunities in a bright classic office lobby"
+          width="1408"
+          height="768"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Classic Editorial Career Studio</p>
+          <h1 id="hero-heading" class="hero-title">
+            Craft a distinguished <em>Resume</em> or <em>CV</em> with classic poise.
+          </h1>
+          <p class="hero-lead">
+            A timeless, light-filled workspace designed for clarity and refinement. Build a tailored 1–2 page Resume for industry roles or a comprehensive Curriculum Vitae for academic and international opportunities.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="resume.html" class="btn btn-primary btn-lg">Start Your Resume</a>
+            <a href="cv.html" class="btn btn-secondary btn-lg">Start Your CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two-Option Home Base: Resume vs CV -->
+    <section id="tracks" class="tracks-section" aria-labelledby="tracks-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Home Base Selection</p>
+          <h2 id="tracks-heading" class="section-title">Two Career Formats, One Classic Foundation</h2>
+          <p class="section-desc">
+            Choose the format that fits your goal. Both the Resume Studio and the Curriculum Vitae (CV) Studio open in dedicated workspaces with live editing and clean PDF printing.
+          </p>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card track-card-active">
+            <div class="track-card-top">
+              <span class="track-tag track-tag-active">Track 01 · Active</span>
+              <span class="track-number" aria-hidden="true">01</span>
+            </div>
+            <h3 class="track-title">Resume</h3>
+            <p class="track-text">
+              Concise, targeted 1–2 page career summary tailored for corporate, executive, and industry roles. Includes live editing, classic typography styles, and clean PDF printing.
+            </p>
+            <ul class="track-list">
+              <li>3 classic light-paper layouts</li>
+              <li>Live A4/Letter sheet preview</li>
+              <li>Instant print-to-PDF formatting</li>
+            </ul>
+            <div class="track-actions">
+              <a href="resume.html" class="btn btn-primary">Open Resume Workspace</a>
+            </div>
+          </article>
+
+          <article class="track-card track-card-active">
+            <div class="track-card-top">
+              <span class="track-tag track-tag-active">Track 02 · Active</span>
+              <span class="track-number" aria-hidden="true">02</span>
+            </div>
+            <h3 class="track-title">Curriculum Vitae (CV)</h3>
+            <p class="track-text">
+              Comprehensive multi-page academic, research, and international dossier covering publications, grants, fellowships, teaching history, and speaking engagements.
+            </p>
+            <ul class="track-list">
+              <li>Publications &amp; citations sections</li>
+              <li>Academic appointments &amp; grants</li>
+              <li>Teaching, speaking &amp; service activities</li>
+            </ul>
+            <div class="track-actions">
+              <a href="cv.html" class="btn btn-primary">Open CV Workspace</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>ResumeCV Studio</strong> — Classic Resume &amp; CV Home Base</p>
+      <p class="footer-note">Both Resume and Curriculum Vitae (CV) studios are active.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="auth.js?v=16"></script>
+</body>
+</html>

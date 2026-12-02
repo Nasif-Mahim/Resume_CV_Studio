@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Workspace — ResumeCV Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ResumeCV Studio Home">
+        <span class="brand-mark" aria-hidden="true">RC</span>
+        <span class="brand-text">
+          <span class="brand-name">ResumeCV Studio</span>
+          <span class="brand-sub">Career Documents</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume <span class="badge badge-active">Active</span></a></li>
+          <li><a href="cv.html" class="nav-link is-current">CV <span class="badge badge-active">Active</span></a></li>
+        </ul>
+      </nav>
+      <div id="auth-nav-slot" class="auth-nav-slot"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="workspace-section" aria-labelledby="workspace-heading">
+      <div class="container">
+        <div class="workspace-header">
+          <div>
+            <p class="eyebrow">Track 02 · Curriculum Vitae Studio</p>
+            <h1 id="workspace-heading" class="section-title">Curriculum Vitae (CV) Workspace</h1>
+          </div>
+
+          <div class="workspace-toolbar" role="group" aria-label="CV template and export controls">
+            <div class="template-switcher">
+              <span class="toolbar-label">Style:</span>
+              <button type="button" class="style-pill is-active" data-template="executive" aria-pressed="true">Executive</button>
+              <button type="button" class="style-pill" data-template="editorial" aria-pressed="false">Editorial</button>
+              <button type="button" class="style-pill" data-template="minimal" aria-pressed="false">Classic Clean</button>
+            </div>
+            <button type="button" class="btn btn-primary" id="print-resume-btn">Print / Save PDF</button>
+          </div>
+        </div>
+
+        <div id="panel-cv" class="workspace-grid">
+          <form class="editor-panel" id="cv-form" novalidate>
+            <fieldset class="form-group">
+              <legend class="form-legend">Candidate &amp; Academic Profile</legend>
+              <div class="field-row">
+                <div class="field">
+                  <label for="cv-input-name">Full Name</label>
+                  <input type="text" id="cv-input-name" autocomplete="name" value="Dr. Julian Mercer">
+                </div>
+                <div class="field">
+                  <label for="cv-input-title">Academic / Professional Title</label>
+                  <input type="text" id="cv-input-title" value="Assistant Professor of Economics">
+                </div>
+              </div>
+              <div class="field-row field-row-3">
+                <div class="field">
+                  <label for="cv-input-email">Email</label>
+                  <input type="email" id="cv-input-email" inputmode="email" value="j.mercer@university.edu">
+                </div>
+                <div class="field">
+                  <label for="cv-input-location">Location / Institution</label>
+                  <input type="text" id="cv-input-location" value="Cambridge, MA">
+                </div>
+                <div class="field">
+                  <label for="cv-input-orcid">ORCID / Website</label>
+                  <input type="text" id="cv-input-orcid" value="orcid.org/0000-0002-1825-0097">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Research &amp; Career Statement</legend>
+              <div class="field">
+                <label for="cv-input-statement">Research Overview</label>
+                <textarea id="cv-input-statement" rows="3">Macroeconomist specializing in monetary policy transmission, labor market dynamics, and empirical econometrics. Author of peer-reviewed articles in leading economic journals and principal investigator on multi-year institutional grants.</textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Academic Appointments &amp; Experience</legend>
+              <div id="cv-appointments-fields" class="experience-fields"></div>
+              <button type="button" class="btn btn-secondary btn-sm" id="add-cv-appt-btn">+ Add Appointment</button>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Publications &amp; Papers</legend>
+              <div id="cv-publications-fields" class="experience-fields"></div>
+              <button type="button" class="btn btn-secondary btn-sm" id="add-cv-pub-btn">+ Add Publication</button>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Grants, Teaching &amp; Service Activities</legend>
+              <div class="field">
+                <label for="cv-input-education">Education &amp; Degrees (one per line)</label>
+                <textarea id="cv-input-education" rows="2">Ph.D. in Economics, Massachusetts Institute of Technology · 2020
+B.A. in Economics &amp; Mathematics, Summa Cum Laude, Yale University · 2015</textarea>
+              </div>
+              <div class="field">
+                <label for="cv-input-grants">Grants, Fellowships &amp; Honors (one per line)</label>
+                <textarea id="cv-input-grants" rows="2">National Science Foundation Research Grant ($240,000) · 2023–2026
+Early Career Teaching Excellence Award · 2022</textarea>
+              </div>
+              <div class="field">
+                <label for="cv-input-activities">Teaching, Speaking &amp; Service Activities (one per line)</label>
+                <textarea id="cv-input-activities" rows="3">ECON 402: Monetary Theory &amp; Policy (Lead Instructor, 2021–Present)
+Keynote Panelist, European Economic Association Annual Congress · 2024
+Referee, Quarterly Journal of Economics &amp; Review of Economic Studies</textarea>
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="preview-panel" aria-label="Live CV document preview">
+            <article id="cv-sheet" class="resume-sheet template-executive">
+              <header class="sheet-header">
+                <h2 id="cv-preview-name" class="sheet-name">Dr. Julian Mercer</h2>
+                <p id="cv-preview-title" class="sheet-role">Assistant Professor of Economics</p>
+                <p id="cv-preview-contact" class="sheet-contact"></p>
+              </header>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Research &amp; Career Statement</h3>
+                <p id="cv-preview-statement" class="sheet-body"></p>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Education</h3>
+                <ul id="cv-preview-education" class="sheet-cv-list"></ul>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Academic Appointments</h3>
+                <div id="cv-preview-appointments" class="sheet-experience-list"></div>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Selected Publications</h3>
+                <ol id="cv-preview-publications" class="sheet-cv-list sheet-cv-ol"></ol>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Grants &amp; Fellowships</h3>
+                <ul id="cv-preview-grants" class="sheet-cv-list"></ul>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Teaching, Speaking &amp; Service Activities</h3>
+                <ul id="cv-preview-activities" class="sheet-cv-list"></ul>
+              </section>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>ResumeCV Studio</strong> — Classic Resume &amp; CV Home Base</p>
+      <p class="footer-note">Both Resume and Curriculum Vitae (CV) studios are active.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="auth.js?v=16"></script>
+  <script src="app.js?v=16"></script>
+</body>
+</html>

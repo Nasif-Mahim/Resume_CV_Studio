@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Workspace — ResumeCV Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ResumeCV Studio Home">
+        <span class="brand-mark" aria-hidden="true">RC</span>
+        <span class="brand-text">
+          <span class="brand-name">ResumeCV Studio</span>
+          <span class="brand-sub">Career Documents</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link is-current">Resume <span class="badge badge-active">Active</span></a></li>
+          <li><a href="cv.html" class="nav-link">CV <span class="badge badge-active">Active</span></a></li>
+        </ul>
+      </nav>
+      <div id="auth-nav-slot" class="auth-nav-slot"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="workspace-section" aria-labelledby="workspace-heading">
+      <div class="container">
+        <div class="workspace-header">
+          <div>
+            <p class="eyebrow">Track 01 · Resume Studio</p>
+            <h1 id="workspace-heading" class="section-title">Resume Workspace</h1>
+          </div>
+
+          <div class="workspace-toolbar" role="group" aria-label="Resume template and export controls">
+            <div class="template-switcher">
+              <span class="toolbar-label">Style:</span>
+              <button type="button" class="style-pill is-active" data-template="executive" aria-pressed="true">Executive</button>
+              <button type="button" class="style-pill" data-template="editorial" aria-pressed="false">Editorial</button>
+              <button type="button" class="style-pill" data-template="minimal" aria-pressed="false">Classic Clean</button>
+            </div>
+            <button type="button" class="btn btn-primary" id="print-resume-btn">Print / Save PDF</button>
+          </div>
+        </div>
+
+        <div id="panel-resume" class="workspace-grid">
+          <form class="editor-panel" id="resume-form" novalidate>
+            <fieldset class="form-group">
+              <legend class="form-legend">Personal Details</legend>
+              <div class="field-row">
+                <div class="field">
+                  <label for="input-name">Full Name</label>
+                  <input type="text" id="input-name" autocomplete="name" value="Eleanor Vance">
+                </div>
+                <div class="field">
+                  <label for="input-role">Target Title</label>
+                  <input type="text" id="input-role" autocomplete="organization-title" value="Senior Financial Analyst">
+                </div>
+              </div>
+              <div class="field-row field-row-3">
+                <div class="field">
+                  <label for="input-email">Email</label>
+                  <input type="email" id="input-email" inputmode="email" autocomplete="email" value="eleanor.vance@example.com">
+                </div>
+                <div class="field">
+                  <label for="input-phone">Phone</label>
+                  <input type="tel" id="input-phone" inputmode="tel" autocomplete="tel" value="+1 (555) 234-8910">
+                </div>
+                <div class="field">
+                  <label for="input-location">Location</label>
+                  <input type="text" id="input-location" autocomplete="address-level2" value="Boston, MA">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Professional Summary</legend>
+              <div class="field">
+                <label for="input-summary">Executive Summary</label>
+                <textarea id="input-summary" rows="3">Results-driven Senior Financial Analyst with 7+ years of experience in corporate FP&amp;A, capital allocation, and executive reporting. Proven track record of improving forecast accuracy by 18% and guiding strategic M&amp;A evaluations.</textarea>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Work Experience</legend>
+              <div id="experience-fields" class="experience-fields"></div>
+              <button type="button" class="btn btn-secondary btn-sm" id="add-exp-btn">+ Add Experience</button>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-legend">Education &amp; Skills</legend>
+              <div class="field-row">
+                <div class="field">
+                  <label for="input-edu-degree">Degree &amp; Major</label>
+                  <input type="text" id="input-edu-degree" value="B.S. in Finance &amp; Economics">
+                </div>
+                <div class="field">
+                  <label for="input-edu-school">Institution &amp; Year</label>
+                  <input type="text" id="input-edu-school" value="Boston University · 2018">
+                </div>
+              </div>
+              <div class="field">
+                <label for="input-skills">Key Skills (comma-separated)</label>
+                <input type="text" id="input-skills" value="Financial Modeling, FP&amp;A, Valuation, SQL, Tableau, Executive Briefing">
+              </div>
+            </fieldset>
+          </form>
+
+          <div class="preview-panel" aria-label="Live resume document preview">
+            <article id="resume-sheet" class="resume-sheet template-executive">
+              <header class="sheet-header">
+                <h2 id="preview-name" class="sheet-name">Eleanor Vance</h2>
+                <p id="preview-role" class="sheet-role">Senior Financial Analyst</p>
+                <p id="preview-contact" class="sheet-contact">
+                  eleanor.vance@example.com · +1 (555) 234-8910 · Boston, MA
+                </p>
+              </header>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Professional Summary</h3>
+                <p id="preview-summary" class="sheet-body"></p>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Experience</h3>
+                <div id="preview-experience" class="sheet-experience-list"></div>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Education</h3>
+                <div class="sheet-edu-row">
+                  <strong id="preview-edu-degree"></strong>
+                  <span id="preview-edu-school"></span>
+                </div>
+              </section>
+
+              <section class="sheet-section">
+                <h3 class="sheet-section-title">Core Competencies</h3>
+                <ul id="preview-skills" class="sheet-skills"></ul>
+              </section>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><strong>ResumeCV Studio</strong> — Classic Resume &amp; CV Home Base</p>
+      <p class="footer-note">Both Resume and Curriculum Vitae (CV) studios are active.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="auth.js?v=16"></script>
+  <script src="app.js?v=16"></script>
+</body>
+</html>
